@@ -53,3 +53,11 @@ By linking the cryptographic identity of an artifact (from content addressable i
 * Implement deployment gates that verify an artifact has a valid provenance record before allowing promotion to production environments
 * Distinguish between human-friendly identifiers (semantic versioning, commit references) for navigation and cryptographic hashes for security and compliance purposes
 * Where human-readable identifiers are used, they should ideally be mapped to their corresponding cryptographic identities in an immutable way, such that the mapping itself cannot be altered or reassigned after the fact
+
+## Links
+
+- [SLSA: Supply-chain Levels for Software Artifacts](https://slsa.dev/spec/v1.0/)
+- [SLSA Provenance specification](https://slsa.dev/spec/v1.0/provenance)
+- [in-toto: A framework to secure the integrity of software supply chains](https://in-toto.io/)
+- [in-toto Attestation Framework](https://github.com/in-toto/attestation)
+- [NIST SSDF SP 800-218](https://csrc.nist.gov/pubs/sp/800/218/final) (PS.2, PS.3)
